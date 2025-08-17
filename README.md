@@ -14,7 +14,7 @@ Today, I tested a free VPN service, **VPN Book**, to understand how VPNs mask IP
 
 - This step highlighted how easily my location and network information are exposed online. (Information redacted for obvious reasons)
 
-![alt](/home/spartan/Desktop/task_8/Screenshots/whatismyip.png)
+![alt](Screenshots/whatismyip.png)
 
 ---
 
@@ -26,11 +26,11 @@ Today, I tested a free VPN service, **VPN Book**, to understand how VPNs mask IP
 
 - VPN Book :
   
-  ![alt](/home/spartan/Desktop/task_8/Screenshots/VPNBook.png)
+  ![alt](Screenshots/VPNBook.png)
 
 - Downloaded OVPN config files : 
   
-  ![alt](/home/spartan/Desktop/task_8/Screenshots/ConfigFiles.png)
+  ![alt](Screenshots/ConfigFiles.png)
 
 ---
 
@@ -42,7 +42,7 @@ Today, I tested a free VPN service, **VPN Book**, to understand how VPNs mask IP
 
 - Using tcp443 vpn config file for this test. Input appropriate username and password as given on the vpn book website.
   
-  ![alt](/home/spartan/Desktop/task_8/Screenshots/openvpn.png)
+  ![alt](Screenshots/openvpn.png)
 
 ---
 
@@ -52,7 +52,7 @@ Today, I tested a free VPN service, **VPN Book**, to understand how VPNs mask IP
 
 - Confirmed that my IP address and location had changed, showing that traffic is now routed through the VPN server.
   
-  ![alt](/home/spartan/Desktop/task_8/Screenshots/vpnused.png)
+  ![alt](Screenshots/vpnused.png)
 
 ---
 
